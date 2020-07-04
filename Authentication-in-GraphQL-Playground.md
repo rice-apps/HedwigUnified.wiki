@@ -46,7 +46,7 @@ To fix this, we'll first need to grab a valid token. The easiest (probably only)
 ```
 where TOKEN is replaced with the token you just copied.
 6. Running the same query, I now get a response:
-```
+```graphql
 {
   "data": {
     "userOne": {
